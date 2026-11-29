@@ -1,0 +1,21 @@
+/* CSS by Ellen Gabis */
+
+/* Color Palette
+    cream = #E6D9C1
+    dark purple = #57305E
+    light purple = #F2DCF2
+    dark seafoam = #185446
+    mint = #c4fadb
+*/
+
+
+/* GLOBAL STYLES - MOBILE FIRST */
+
+body {
+    background-color: #57305E;
+    color: #c4fadb;
+}
+
+a {
+    color: #f2dcf2;
+}
